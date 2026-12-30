@@ -1,0 +1,13 @@
+[project]
+name = "asi-checklist-mcp"
+version = "0.1.0"
+description = "OWASP ASI01-10 (Agentic) + LLM Top 10 2026 reference MCP for pentest agents"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0.0,<2"]
+
+[project.scripts]
+asi-checklist-mcp = "asi_checklist_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
